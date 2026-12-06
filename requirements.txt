@@ -1,0 +1,3 @@
+astrapy
+sentence-transformers
+python-dotenv
